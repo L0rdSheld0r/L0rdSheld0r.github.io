@@ -102,8 +102,27 @@
   },
 {
     "username": "Zornkoenigin",
-    "followers": 26945,
+    "followers": 26942,
     "videos": [
+  {
+    "id": "2954552797",
+    "stream_id": "319745585894",
+    "user_id": "178472108",
+    "user_login": "zornkoenigin",
+    "user_name": "Zornkoenigin",
+    "title": "Happy Dezember | !prozis | !holy | !marleyspoon | !ankerkraut | !hitech | !elgato",
+    "description": "",
+    "created_at": "2026-12-10T07:44:59Z",
+    "published_at": "2026-12-10T07:44:59Z",
+    "url": "https://www.twitch.tv/videos/2954552797",
+    "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/f51c4907424b8b06ad41_zornkoenigin_319745585894_1796888694//thumb/thumb0-%{width}x%{height}.jpg",
+    "viewable": "public",
+    "view_count": 1671,
+    "language": "de",
+    "type": "archive",
+    "duration": "2h48m30s",
+    "muted_segments": null
+  },
   {
     "id": "2953659391",
     "stream_id": "319733693158",
@@ -178,25 +197,6 @@
     "language": "de",
     "type": "archive",
     "duration": "3h7m0s",
-    "muted_segments": null
-  },
-  {
-    "id": "2927450119",
-    "stream_id": "319191282791",
-    "user_id": "178472108",
-    "user_login": "zornkoenigin",
-    "user_name": "Zornkoenigin",
-    "title": "Selbsthilfegruppe für anonyme Forever Süchtige | !prozis | !holy | !marleyspoon | !ankerkraut | !hitech | !elgato",
-    "description": "",
-    "created_at": "2026-11-13T08:02:14Z",
-    "published_at": "2026-11-13T08:02:14Z",
-    "url": "https://www.twitch.tv/videos/2927450119",
-    "thumbnail_url": "https://static-cdn.jtvnw.net/cf_vods/d3fi1amfgojobc/7824a000dcff51b6d7d3_zornkoenigin_319191282791_1794556929//thumb/thumb0-%{width}x%{height}.jpg",
-    "viewable": "public",
-    "view_count": 2321,
-    "language": "de",
-    "type": "archive",
-    "duration": "3h38m10s",
     "muted_segments": null
   }
 ]
